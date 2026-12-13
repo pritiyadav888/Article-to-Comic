@@ -99,6 +99,7 @@ Most AI demos work once and break on the second run. Every cell in this notebook
 
 You don't have to stick to Ducky, MIT articles, or these four languages. The notebook is designed as a modular template you can adapt in seconds:
 
+* **Before you start:** Double-check that `BUDGET_MODE = True` is set in Cell 1 so you accidentally don't trigger paid video calls.
 * **Any Article or Custom Text (Cell 2):** Paste any public URL (even a Markdown link—`sanitize_url()` cleans it). If a site is paywalled or blocks scrapers, bypass `fetch_article_text()` and paste your own notes or blog draft directly into `ARTICLE_TEXT`.
 * **Any Host Character & Art Style (Cell 2):** Change `HOST_NAME`, `HOST_IDEA`, and `ART_STYLE` (e.g., *a retro 1960s textbook owl*, *a watercolor fox scientist*, *black-and-white manga robot*). Delete `0_char_sheet.png` and re-run Cell 5 to lock in the new look before rendering panels.
 * **Any Language or Script (Cells 1 & 2):** Edit `TARGET_LANGUAGES_CSV` to add Punjabi, Tagalog, Japanese, Arabic, or any language Gemini supports. For non-Latin scripts, install the matching Noto font in Cell 1 (e.g., `fonts-noto-cjk` or `fonts-noto-extra`) and map it in `FONTS` in Cell 6.
