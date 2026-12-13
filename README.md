@@ -14,18 +14,22 @@ Turn **any public article URL** into a fact-checked, 16:9 illustrated comic stor
 > **1. Character Lock-In (`0_char_sheet.png`)**  
 > One model sheet keeps Ducky's goggles, line weight, and colors consistent across every chapter.
 >
-> ![Ducky Character Reference Sheet](images/0_char_sheet.png)
+> ![Ducky Character Reference Sheet]
+> <img width="1376" height="768" alt="0_char_sheet" src="https://github.com/user-attachments/assets/a3d00c7e-7414-4e39-be93-42fd08318ef8" />
+
 
 > **2. Same 2D Art, Five Languages ($0 Extra Image Cost)**
 >
-> | English Master (`scene_1_english.png`) | Hindi Devanagari (`scene_1_hindi.png`) |
+> | Hindi Devanagari (`scene_1_hindi.png`) |
+> <img width="1376" height="930" alt="hindin" src="https://github.com/user-attachments/assets/d369d5bc-a371-4398-9305-aac7150ef35c" />
+
 > | :---: | :---: |
-> | ![English Chapter 1](images/scene_1_english.png) | ![Hindi Chapter 1](images/scene_1_hindi.png) |
 
 > **3. Animated Motion Comic (`comic_movie.mp4` / `full_comic_movie.mp4`)**  
 > *(Drag and drop `comic_movie.mp4` or `full_comic_movie.mp4` here in GitHub's README editor to embed a playable video player, or display `images/ducky_demo.gif` below.)*
 >
-> ![Ducky Motion Comic Demo](images/ducky_demo.gif)
+> ![Ducky Motion Comic Demo]
+> https://github.com/user-attachments/assets/a20cf791-46d0-4a2b-b645-1339b83a3475
 
 > **4. Live Grounding Gate Catch (MIT News *AlgoPilot* Run)**  
 > Before spending $0 on image generation, Step 4 caught a subtle AI embellishment in Scene 6 and halted automatically:
