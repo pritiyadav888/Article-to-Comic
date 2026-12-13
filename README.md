@@ -1,4 +1,3 @@
-```markdown
 # Build a Multilingual, Fact-Grounded Article-to-Comic Studio in 8 Cells
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pritiyadav888/Article-to-Comic/blob/main/Article_to_Comic_Movie_Studio.ipynb)
