@@ -3,6 +3,10 @@ name: Build and Deploy Codelab
 on:
   push:
     branches: ["main"]
+    paths:
+      - "codelab.md"
+      - "images/**"
+      - ".github/workflows/deploy-codelab.yml"
   workflow_dispatch:
 
 permissions:
@@ -37,6 +41,8 @@ jobs:
           claat export -o dist codelab.md
           mkdir -p public
           cp -r dist/*/* public/
+          if [ -d "images" ]; then cp -r images public/images; fi
+          sed -i 's|<google-codelab |<google-codelab home-url="https://github.com/pritiyadav888/Article-to-Comic" |g' public/index.html
           touch public/.nojekyll
 
       - name: Configure Pages
