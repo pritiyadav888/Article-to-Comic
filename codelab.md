@@ -10,6 +10,7 @@ feedback link: https://github.com/pritiyadav888/Article-to-Comic/issues
 
 ## Overview
 Duration: 5:00
+![Meet Ducky — Your Comic Host](images/0_char_sheet.png)
 
 In this workshop, you will build a production-style Python pipeline in **Google Colab** that turns any public article URL into a fact-checked, 16:9 illustrated comic storyboard starring **Ducky**—localized into **English, Spanish, French, German, and Hindi** for the cost of a single text call, with an optional narrated motion-comic video.
 
